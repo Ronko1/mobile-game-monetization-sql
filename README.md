@@ -57,3 +57,15 @@ Connecting purchase data with `user_sessions` (using pre-aggregated CTEs to avoi
 
 ## Files in This Repository
 * `game_monetization_analysis.sql` — Full PostgreSQL script including data validation, segmentation, and session behavior queries.
+
+
+## 📊 Tableau Dashboard
+
+### 1. Monetization Overview
+![Monetization Overview](page1.png)
+
+### 2. Revenue Drivers & Gameplay
+![Revenue Drivers](page2.png)
+
+### 3. Player Demographics
+![Player Demographics](page3.png)
